@@ -1,10 +1,10 @@
 /* Single font import instead of multiple */
-@import url("https://fonts.googleapis.com/css2?family=Boldonse&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&display=swap');
 
 /* Variables for easy customization */
 :root {
-  --primary-font: "Boldonse", sans-serif;
-  --secondary-font: "Bodoni Moda", serif;
+  --primary-font: 'Boldonse', sans-serif;
+  --secondary-font: 'Bodoni Moda', serif;
   --primary-color: #e0e0e0;
   --secondary-color: rgba(255, 255, 255, 0.5);
   --quote-size: 8vw;
@@ -33,14 +33,14 @@ body {
 
 /* Background noise effect with will-change optimization */
 body::before {
-  content: "";
+  content: '';
   position: fixed;
   top: -50%;
   left: -50%;
   width: 200%;
   height: 200%;
   background: transparent
-    url("http://assets.iceable.com/img/noise-transparent.png") repeat 0 0;
+    url('http://assets.iceable.com/img/noise-transparent.png') repeat 0 0;
   background-size: 300px 300px;
   animation: noise-animation 0.3s steps(5) infinite;
   opacity: 1;
@@ -151,7 +151,9 @@ body::before {
   pointer-events: none;
   mix-blend-mode: difference;
   z-index: 9999;
-  transition: width 0.2s, height 0.2s;
+  transition:
+    width 0.2s,
+    height 0.2s;
   will-change: transform;
 }
 
